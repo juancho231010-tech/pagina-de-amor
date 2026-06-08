@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Georgia', serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #0B1D3A, #1B365D);
+    overflow: hidden;
+    position: relative;
+}
+
+.cielo-nocturno {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.luna {
+    position: absolute;
+    top: 40px;
+    right: 50px;
+    width: 70px;
+    height: 70px;
+    background: #FFFDF0;
+    border-radius: 50%;
+    box-shadow: 0 0 25px rgba(255, 253, 240, 0.6);
+}
+
+.estrellas {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 40px),
+        radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 30px),
+        radial-gradient(white, rgba(255,255,255,.1) 2px, transparent 40px);
+    background-size: 550px 550px, 350px 350px, 250px 250px;
+    background-position: 0 0, 40px 60px, 130px 270px;
+    opacity: 0.8;
+}
+
+.tarjeta-romantica {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    padding: 35px 25px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    max-width: 450px;
+    width: 90%;
+    z-index: 2;
+}
+
+.titulo-principal {
+    color: #1B365D;
+    font-size: 32px;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.corazon-rosado {
+    font-size: 80px; 
+    margin: 15px 0;
+    display: inline-block;
+    animation: latir 1.4s infinite alternate ease-in-out;
+}
+
+.texto-carta {
+    color: #333;
+    font-size: 19px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.texto-dedicatoria {
+    color: #ff4d6d;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: #ff4d6d;
+    color: white;
+    padding: 12px 28px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(255, 77, 109, 0.4);
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+#mensaje-final h2 {
+    color: #ff4d6d;
+    font-size: 28px;
+    margin-top: 25px;
+    animation: aparecer 1.5s ease forwards;
+}
+
+.oculto {
+    display: none;
+}
+
+@keyframes latir {
+    to { transform: scale(1.15); }
+}
+
+@keyframes aparecer {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
